@@ -1,9 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "yakin",
-  "huruf_pertama": "y",
-  "huruf_kedua": "a",
-  "bahasa": "Indonesia",
-  "sumber_rujukan": "KBBI Daring",
-  "status_definisi": "menunggu-verifikasi-entri"
-}
+{"kata":"yakin","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
